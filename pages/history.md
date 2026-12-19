@@ -81,7 +81,7 @@ SZDIY 诞生于 SZLUG，2009 年 3 月 1 日 SZLUG 嵌入式爱好者聚会。
 <div class="history-photo" markdown="block">
 ![SZDIY 2023 Meetup]({{ site.url }}/assets/images/20231207-Meetup-small.jpg)
 
-2023 年 7 月 12 日，社区重建了实体空间，恢复了周四晚的固定聚会。
+2023 年 12 月 7 日，社区重建了实体空间，恢复了周四晚的固定聚会。
 </div>
 
 <div class="history-photo" markdown="block">
