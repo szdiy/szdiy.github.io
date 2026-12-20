@@ -5,40 +5,46 @@ permalink: intro
 
 # Intro 社区介绍
 
-深圳DIY（SZDIY）是一个自由软硬件社区，最初由来自 SZLUG（Shenzhen Linux User Group）的 Linux 爱好者于 2009 年创立。社区线上采用邮件列表和 IRC 交流想法，线下定期举办聚会来分享各自领域的知识、交流想法、协作推进项目。社区鼓励大家动手协作，解决日常生活中所遇到的实际问题。经历数年积累，社区沉淀下了不少原创 DIY 项目，同时凝聚了众多来自不同领域的技术人才，逐渐形成了『行胜于言』的社区文化。
+深圳DIY（SZDIY）是深圳的自由软硬件社区，由一群来自深圳 Linux 用户组（SZLUG）的 Linux 爱好者于 2009 年创立。最初，大家通过邮件列表和 IRC 交流，也在成员家中聚会、展示作品。2011 年起，大家每周四晚在柴火见面。2014 年，成员们在白石洲合租了第一间自己的工作室。我们鼓励动手解决生活中的问题，提倡行胜于言。社区由成员自愿维护，实体空间的租金由认证会员共同承担。
 
-Shenzhen DIY Community (SZDIY) is a free software and open hardware community based in Shenzhen. It was initially founded in 2009 by Linux enthusiasts from SZLUG (Shenzhen Linux User Group). Members exchange ideas online through the mailing list and IRC, and meet regularly in person to share knowledge and collaborate on projects. SZDIY encourages hands-on collaboration to solve practical problems encountered in daily life. Over the years, the community has created numerous original DIY projects and has attracted talented individuals from diverse domains, gradually fostering a culture that emphasizes action over mere words.
+Founded in 2009 by Linux enthusiasts from the Shenzhen Linux User Group (SZLUG), SZDIY is a free software and open hardware community based in Shenzhen. In the early days, we exchanged ideas on the mailing list and IRC, and met in members’ homes to show each other what we were making. In 2011, we began meeting at Chaihuo on Thursday evenings. In 2014, we rented our first shared workshop in Baishizhou. We believe actions speak louder than words and encourage hands-on solutions to everyday problems. Members volunteer their time to run the community. Certified members share the cost of renting the hackerspace.
 
 ## Mission 使命
 
-- 自由：社区鼓励和支持个人思想、表达和行动的自由，自由软件精神也是其中重要的组成部分，有助于保障用户的自由和隐私，确保技术的共享和开放。
-- 分享：社区提倡开放和透明的合作方式和知识共享，促进参与者之间的沟通和信息交流，让每个人都有机会从中受益并做出贡献。
-- 进步：社区强调不断学习和不断进步的态度和精神，鼓励参与者不断研究和尝试新技术和新方法，以创造更好的东西，并积极地探索和解决问题。
-- Freedom: The community encourages and supports the freedom of individual thought, expression, and action. The spirit of free software is also a crucial component, ensuring the freedom and privacy of users, while promoting the sharing and openness of technology.
-- Sharing: The community advocates for open and transparent collaboration and knowledge sharing. It fosters communication and information exchange among participants, providing opportunities for everyone to benefit and contribute.
-- Progress: The community emphasizes a commitment to continuous learning and improvement. It encourages members to experiment with new technologies and approaches, build better things, and solve real-world problems.
+- 自由：我们尊重每个人独立思考、表达和行动的自由，支持自由软件，重视用户的自由与隐私。
+- 分享：我们鼓励公开交流知识和经验，让每个人都有机会参与合作、从中受益。
+- 进步：我们在实践中学习，尝试新的技术和方法，改进作品，解决问题。
+- Freedom: We respect everyone’s freedom to think, speak and act independently. We support free software and value users’ freedom and privacy.
+- Sharing: We encourage people to share knowledge and experience openly so everyone can contribute and benefit.
+- Progress: We learn by doing, trying new tools and methods to improve what we make and solve problems.
 
 ## Key Events 大事记
 
-* 2009-04-19 SZDIY 成立。
+* 2009-04-19 SZDIY 以邮件列表建立的日子作为社区的成立纪念日。
 * 2011-08-11 柴火 MakerSpace 为 SZDIY 提供每周四晚的固定聚会场地（至 2014-04-08 为止）。
+* 2012-04-08 SZDIY 参加深圳 Mini Maker Faire。
 * 2013-10-18 SZDIY 的首届 Hack42 Hackathon 在开放制造空间 Techspace 成功举办。
+* 2014-04-03 SZDIY 公布会员制度，明确由认证会员共同承担空间运营费用，周四聚会免费向所有人开放。
 * 2014-04-08 SZDIY Hackerspace 在白石洲工业区成立。
 * 2015-01-01 社区项目 Artanis 被接纳成为 GNU 官方项目，是 SZDIY 为自由软件运动做出的贡献之一。
 * 2017-09-24 SZDIY 与 LAB ZERO (lab0x0) 联合举办 IOT Hackathon。
 * 2017-10-07 SZDIY Hackerspace 搬到科技园科苑西小区 33 栋 515 室。
 * 2019-04-19 SZDIY 成立 10 周年。
 * 2020-04-30 SZDIY 每周四的固定聚会从此转向线上。
-* 2023-04-15 SZDIY 恢复线下聚会。
-* 2023-12-07 SZDIY Hackerspace 搬到高新南区香港科技大学产学研大楼 314-P。
-* 2009-04-19 SZDIY was established.
+* 2023-04-15 SZDIY 恢复每周一次的线下聚会，时间为周六下午。
+* 2023-12-07 SZDIY 在香港科技大学产学研大楼 314-P 室重建实体空间，恢复周四晚聚会。
+* 2025-01-11 SZDIY 从 314-P 室搬到同楼的 314-E 室。
+* 2009-04-19 SZDIY marks its anniversary on the day its mailing list was set up.
 * 2011-08-11 Chaihuo MakerSpace provided a fixed gathering place for SZDIY every Thursday evening (until April 8, 2014).
+* 2012-04-08 SZDIY took part in the Shenzhen Mini Maker Faire.
 * 2013-10-18 The inaugural Hack42 Hackathon, hosted by SZDIY, was successfully held at the Techspace open manufacturing space.
+* 2014-04-03 SZDIY announced its membership policy. Certified members would share the cost of running the hackerspace, and Thursday meetups would be free and open to everyone.
 * 2014-04-08 SZDIY Hackerspace was established in the Baishizhou Industrial Zone.
 * 2015-01-01 The community project, Artanis, was accepted as an official GNU project, marking one of SZDIY's contributions to the free software movement.
 * 2017-09-24 SZDIY and LAB ZERO (lab0x0) co-organized the IOT Hackathon.
 * 2017-10-07 SZDIY Hackerspace relocated to Room 515, Building 33, Keyuanxi Community, Science Park.
 * 2019-04-19 SZDIY celebrated its 10th anniversary.
-* 2020-04-30 SZDIY's fixed weekly gatherings shifted to online platforms.
-* 2023-04-15 SZDIY resumed offline gatherings.
-* 2023-12-07 SZDIY Hackerspace relocated to Room 314-P, HKUST Industry, Education and Research Building, Nanshan District, Shenzhen.
+* 2020-04-30 SZDIY moved its weekly Thursday meetups online.
+* 2023-04-15 SZDIY resumed weekly in-person meetups on Saturday afternoons.
+* 2023-12-07 SZDIY reopened its hackerspace in Room 314-P of the HKUST Industry, Education and Research Building and resumed Thursday evening meetups.
+* 2025-01-11 SZDIY moved from Room 314-P to Room 314-E in the same building.

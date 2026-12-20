@@ -5,52 +5,44 @@ permalink: participate
 
 # Get Involved 如何参与
 
+## Weekly Meetup 每周聚会
+
+每周四晚的聚会免费向所有人开放。时间和地点见[首页](/)，近期安排见[聚会页](/meetup)。
+<br/>Thursday evening meetups are free and open to everyone. See the [homepage](/) for the time and location and the [meetup page](/meetup) for upcoming events.
+
 ## Mailing List 邮件列表
 
-申请加入邮件组的两种方法：
+订阅邮件列表：发邮件至 [szdiy+subscribe@googlegroups.com](mailto:szdiy+subscribe@googlegroups.com)，或通过 [Google Groups](https://groups.google.com/g/szdiy) 加入。
+<br/>To subscribe, email [szdiy+subscribe@googlegroups.com](mailto:szdiy+subscribe@googlegroups.com) or join via [Google Groups](https://groups.google.com/g/szdiy).
 
-* 发任意邮件到：[szdiy+subscribe@googlegroups.com](mailto:szdiy+subscribe@googlegroups.com)
-* 打开谷歌邮件组的链接：[https://groups.google.com/forum/#!forum/szdiy](https://groups.google.com/forum/#!forum/szdiy)
+## WeChat Official Account & Group 微信公众号与微信群
 
-There are two ways to join our mailing list:
-
-* Simply send an email to [szdiy+subscribe@googlegroups.com](mailto:szdiy+subscribe@googlegroups.com)
-* Open the following link to access our Google Groups page: [https://groups.google.com/forum/#!forum/szdiy](https://groups.google.com/forum/#!forum/szdiy)
-
-## IRC 聊天室
-
-IRC server: irc.freenode.net  
-Channel: #szdiy
-
-或者你也可以登录 freenode 的 [网页版](https://irc.com/?channels=szdiy) 加入我们的在线讨论。  
-Or you can join our online chat with freenode's [web](https://irc.com/?channels=szdiy) client.
-
-## WeChat Official Account & Group 关注微信公众号加入微信群
-
-* WeChat: szdiyorg
-
-你可以在参加线下聚会时，加入我们的微信群。  
-You can join our WeChat group by following our official account when attending offline gatherings.
+微信公众号：szdiyorg。参加线下聚会时可以加入微信群。
+<br/>Official account: szdiyorg. You can join our WeChat group at an in-person meetup.
 
 ## Follow Us on the Fediverse 关注或加入联邦宇宙
 
-* Account: [@bot@szdiy.social](https://szdiy.social/@bot)
-* Join our instance: [szdiy.social](https://szdiy.social/)
-
-你可以在联邦宇宙中关注我们的发布账号，也可以直接加入我们的 [联邦宇宙节点](https://szdiy.social/)。  
-You can follow our public account in the Fediverse, or you can directly join our [Fediverse instance](https://szdiy.social/).
-
-## Weekly Meetup 每周聚会
-
-我们每周四有固定聚会，免费对外开放，请到 [首页](/) 查看我们的活动时间和相关信息。  
-We hold regular meetups every Thursday, which are open to the public free of charge. Please visit our [homepage](/) to check out our event schedule and related information.
+你可以在联邦宇宙关注 [@bot@szdiy.social](https://szdiy.social/@bot)，也可以加入我们的节点 [szdiy.social](https://szdiy.social/)。
+<br/>Follow [@bot@szdiy.social](https://szdiy.social/@bot) on the Fediverse or join our instance at [szdiy.social](https://szdiy.social/).
 
 ## Share a Topic 主题分享
 
-如果你有有趣的技术话题分享，可以发邮件给管理员：_szdiyadm[at]gmail.com_。  
-If you have an interesting technical topic you'd like to share, feel free to contact us at _szdiyadm[at]gmail.com_.
+想分享技术话题，请发邮件联系管理员：_szdiyadm[at]gmail.com_。
+<br/>To give a technical talk, please email the administrators at _szdiyadm[at]gmail.com_.
 
-## Apply for Certified Membership 申请会员
+聚会由成员组织，网站和设备也由大家一起维护。想搭把手，可以在周四聚会时问问大家最近有什么需要帮忙的。
+<br/>Members organize meetups and look after the website and equipment. If you’d like to help, ask at a Thursday meetup what needs doing.
 
-如果你很喜欢我们的社区氛围、认同我们的社区文化，希望加入成为我们的认证会员，可以参看 [会员制度](/membership) 申请加入。  
-If you enjoy being part of the community, share our values, and would like to become a Certified Member, please see our Membership page for details.
+## Apply for Certified Membership 申请认证会员
+
+如果你认同社区文化，想成为认证会员，请参阅[会员制度](/membership)。
+<br/>If you share our values and would like to become a certified member, see our [membership policy](/membership).
+
+## IRC 聊天室
+
+IRC 目前不是社区的主要交流渠道。
+<br/>IRC is not currently a primary communication channel for SZDIY.
+
+* 服务器 / Server: irc.freenode.net
+* 频道 / Channel: #szdiy
+* 网页版 / Web client: [IRC.com](https://irc.com/?channels=szdiy)

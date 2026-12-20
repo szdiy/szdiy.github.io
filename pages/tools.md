@@ -5,40 +5,42 @@ permalink: tools
 
 # Tools 工具列表
 
-仅开放给认证会员使用  
-For Certified Members Only
+以下工具仅供[认证会员](/membership)使用。
+<br/>The following tools are for [certified members](/membership) only.
 
-* Available AI models 提供以下AI模型
+* AI Models AI 模型
   * deepseek-flash
   * deepseek-flash-uncensored-fp8
   * nemotron-3-ultra-550b-a55b
   * nemotron-3.5-lightning-30b-a3b
   * nemotron-3.5-super-vl-120b-a12b
-   
-* NAS 网络附加存储
-  * 12th Gen Intel(R) Core(TM) i3-12100F 4核 8线程
-  * 2条共16GB 2666MHz DDR4
-  * AMD Radeon RX 6650 XT
-  * 8.57 TB
 
-* Digital Oscilloscopes 示波器 
-  * Rigol DS1102E Bandwidth: 100 MHz, Channels: 2
+* NAS 网络附加存储
+  * 处理器：Intel Core i3-12100F（第 12 代，4 核 8 线程）<br/>CPU: 12th Gen Intel Core i3-12100F (4 cores, 8 threads)
+  * 内存：16 GB DDR4，2666 MHz（2 条）<br/>Memory: 16 GB DDR4, 2666 MHz (2 modules)
+  * 显卡 / GPU: AMD Radeon RX 6650 XT
+  * 存储 / Storage: 8.57 TB
+
+* Digital Oscilloscope 数字示波器
+  * Rigol DS1102E，100 MHz，双通道<br/>Rigol DS1102E, 100 MHz, 2 channels
 
 * Resin 3D Printer 树脂 3D 打印机
   * Anycubic Photon Mono
-  * Anycubic Wash 2.0 
-* FDM 3D Printer FDM 3D 打印机
+  * Anycubic Wash 2.0
+
+* FDM 3D Printers FDM 3D 打印机
   * MakerBot Cupcake CNC
   * [Bambu Lab A2L](/printer)
- 
-* Robotic arm 机械臂 
+
+* Robotic Arm 机械臂
   * ONERO Robotic Arm A1 stand
 
 # Boards & Parts 开发板和零件
 
-[开发板和零件](boards-and-parts/boards)
+[查看开发板和零件清单](/boards-and-parts/boards)
+<br/>[View boards and parts](/boards-and-parts/boards)
 
 # Email 电子邮箱
 
-所有认证会员均可以获得以 `@szdiy.org` 结尾的专属电子邮箱，即使后期退出认证会员也可保留该邮箱。  
-All Certified Members are eligible for an `@szdiy.org` email address, which they may retain even after leaving Certified Membership.
+认证会员可获得 `@szdiy.org` 邮箱，退出认证会员后仍可保留。
+<br/>Certified members can get an `@szdiy.org` email address and keep it after their certified membership ends.

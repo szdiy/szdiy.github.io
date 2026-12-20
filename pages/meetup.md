@@ -7,17 +7,28 @@ permalink: meetup
 
 ## Weekly Talks 主题分享
 
-- 每周四的固定聚会均会安排主题分享，请密切留意邮件组：[szdiy@googlegroups.com](https://groups.google.com/g/szdiy)。
-- 聚会日历：
-- Our Thursday meetups usually feature a talk or sharing session. Check the mailing list for upcoming topics and updates.
-- Meetup Calendar:
+周四聚会通常有技术分享，大家也可以自由交流。
+<br/>Thursday meetups usually include a technical talk and time for informal discussion.
 
-<iframe src="https://calendar.google.com/calendar/embed?src=1b1dd602b762014abe5ac8f1b8795549285a97dd8ef19c2358958a6adcfb8df5%40group.calendar.google.com&ctz=Asia%2FShanghai" style="border: 0" width="640" height="480" frameborder="0" scrolling="no"></iframe>
+没有安排主题分享的周四，大家也照常见面，做自己的项目，聊聊最近的发现。
+<br/>On Thursdays without a scheduled talk, we still meet to work on our projects and share what we’ve been exploring.
 
-## Past Records 往期记录
+聚会免费开放，时间和地点见[首页](/)。请查看[邮件列表](https://groups.google.com/g/szdiy)，了解近期主题及安排。
+<br/>Meetups are free and open to everyone. See the [homepage](/) for the time and location. Check the [mailing list](https://groups.google.com/g/szdiy) for upcoming topics and schedule updates.
+
+想分享一个技术话题？请看[如何参与](/participate#share-a-topic-主题分享)。
+<br/>Interested in giving a talk? See [Get Involved](/participate#share-a-topic-主题分享).
+
+[Meetup Calendar 聚会日历](https://calendar.google.com/calendar/embed?src=1b1dd602b762014abe5ac8f1b8795549285a97dd8ef19c2358958a6adcfb8df5%40group.calendar.google.com&ctz=Asia%2FShanghai)
+
+<iframe src="https://calendar.google.com/calendar/embed?src=1b1dd602b762014abe5ac8f1b8795549285a97dd8ef19c2358958a6adcfb8df5%40group.calendar.google.com&ctz=Asia%2FShanghai" title="SZDIY 聚会日历 / SZDIY Meetup Calendar" style="border: 0; max-width: 100%;" width="640" height="480" frameborder="0" scrolling="no"></iframe>
+
+## Past Meetups 往期记录
 
 | 日期 | 主题 | 分享者 | 奖项 |
 |-----|------|--------|------|
+| 12/17/2026 | 手搓一只机械鸭：Microduck 开源机器人实践 | Yuuki | |
+| 12/10/2026 | 硬件即代码：Cyanotype 的设计与实现 | Haochen Wu | |
 | 12/3/2026 | 夺回我们的计算机——复古计算、黑客精神与 AI 大破解时代 | 哥伦布 | |
 | 11/26/2026 | 可以存prompt的vibe coding小键盘，以及技术合作社的构想 | Dolphin | |
 | 11/19/2026 | 线缆选型与排坑 | Felix | |
@@ -127,6 +138,7 @@ permalink: meetup
 | 6/6/2024 | AI butter camera 设计指东 | 徐开、Nathan | |
 | 5/30/2024 | 基于 Visual Studio Code 的 Zephyr 开发 | 张宇奇 | |
 | 5/23/2024 | 音乐计算 - MIDI 与合成器 | 枯萧 | |
+| 5/16/2024 | DIY 与自由精神——美国之旅随想 | Terry | |
 | 5/9/2024 | AI butter camera 设计指北 | 徐开 | |
 | 4/25/2024 | 创客文化与自由软件 | danfei | |
 | 4/18/2024 | 自媒体赛道指南 | Tom | |
@@ -158,8 +170,10 @@ permalink: meetup
 | 4/29/2023 | 我对低速自动驾驶的一些了解 | BOSS | |
 | 4/22/2023 | 如何 DIY 动态赛车模拟设备 | 老徐 | |
 | 4/15/2023 | 疫情后的首次聚会 | danfei | |
+| 1/9/2020 | 铜豌豆 Linux 发行版简介 | Faris Xiao | |
 | 6/27/2019 | 如何制作嵌入式的 Linux 发行版 | 高帅富 | |
 | 6/20/2019 | 技术爱好者 | 王同学 | |
+| 12/13/2018 | GreenPAK 混合信号可配置 IC | atommann | |
 | 8/9/2018 | Debian Conference 18 | Rafael Lee | |
 | 7/5/2018 | 影响万用电表精度的因素 | Rafael Lee | |
 | 5/3/2018 | 蓝牙 Mesh | Aaron Xu | |
@@ -170,11 +184,14 @@ permalink: meetup
 | 12/7/2017 | LoRa101 | 高帅富 | |
 | 11/30/2017 | 做一个简单编译器 | Nala | |
 | 11/16/2017 | 打字游戏 Kana Game 的前端开发 | Terry | |
+| 11/16/2017 | 飞行器项目与 Piet 编程语言 | Yuichi | |
 | 10/26/2017 | 智能家居系统改造 | 吴海鹏 | |
 | 10/19/2017 | 空间改造计划 | danfei | |
 | 10/12/2017 | 浅谈一种脚本语言 | Terry | |
 | 10/5/2017 | 自由硬件 USBcablecracker | Rafael Lee | |
 | 9/28/2017 | 科(an)普(li)区块链技术 1.0 之 Bitcoin | Michael | |
+| 9/21/2017 | 全栈老虎机（续） | 高帅富 | |
+| 9/14/2017 | 常见开源协议的对比分析 | 夏涛 | |
 | 9/7/2017 | 如何制作自签名证书 | 阿丰 | |
 | 8/31/2017 | 全栈老虎机 | 高帅富 | |
 | 8/24/2017 | 如何在阳台水培蔬菜 | danfei | |
@@ -207,5 +224,10 @@ permalink: meetup
 | 9/24/2015 | GOLF GUI 框架项目 | 大江 | |
 | 5/14/2015 | 日本自由软件 Hacker NIIBE 到访 | NIIBE Yutaka | |
 | 2/5/2015 | 翻滚吧，橘子！ | danfei | |
+| 1/22/2015 | 机器人与物联网的商业模式 | 唐辛格 | |
 | 11/27/2014 | Banana Pro 开发板 | Tony | |
+| 7/31/2014 | 从汽车电子眼项目谈产品与市场 | 刘达 | |
 | 5/29/2014 | 自制 CNC 调试 | laowang | |
+| 4/24/2014 | 地铁掘进机刀具的破岩特性 | cmer | |
+| 2/13/2014 | 2013 年度总结及来年展望 | Nala Ginrut | |
+| 1/27/2013 | 开源机器人 | 张浩 | |

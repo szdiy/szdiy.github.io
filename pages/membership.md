@@ -5,31 +5,63 @@ permalink: membership
 
 # Membership 会员制度
 
-SZDIY 会员分为普通会员与认证会员。SZDIY members are divided into two categories: regular members and certified members.
+周四聚会免费向所有人开放，无需先成为会员。<br/>
+Thursday meetups are free and open to everyone. You don’t need to be a member to attend.
 
-1. 『普通会员』，只要满足了这些条件则被认为是普通会员：认同社区文化；订阅社区的邮件列表；参加过线上讨论或线下的聚会/活动。Regular members: Anyone who meets the following criteria is considered a regular member: alignment with community culture, subscription to the community's mailing list, and participation in online discussions or offline gatherings/activities.
+SZDIY 会员分为普通会员与认证会员。<br/>
+SZDIY has two membership categories: regular and certified.
 
-2. 『认证会员』，是由普通会员升级而来，具有一定技术能力，高度认同社区文化，热爱分享，具有团队合作能力。可加入 szdiy-dev 邮件列表，讨论发起并参与社区项目。全天候访问 SZDIY Hackerspace，定期获取社区财务简报及社区发展计划，拥有对社区重要决定进行投票的权利。由于 SZDIY Hackerspace 是认证会员共同出资筹建，故认证会员有义务定期向社区捐赠以确保空间正常运营。Certified members: Certified Members are Regular Members who have demonstrated technical skills, a strong commitment to the community, a willingness to share, and the ability to collaborate with others. They can join the szdiy-dev mailing list, initiate and participate in community projects. They have 24/7 access to SZDIY Hackerspace, receive regular financial briefings and community development plans, and have the right to vote on important community decisions. As SZDIY Hackerspace is collectively funded by certified members, Certified Members are expected to contribute regularly to help keep the hackerspace running.
+1. **普通会员 / Regular members**<br/>
+   认同社区文化、订阅社区邮件列表，并参加过线上讨论或线下活动，即为普通会员。<br/>
+   You are a regular member if you share our values, subscribe to our mailing list and have taken part in an online discussion or an in-person event.
+
+2. **认证会员 / Certified members**<br/>
+   认证体现了社区成员在日常交流与合作中对彼此的认可。<br/>
+   Certification reflects the recognition members earn from one another through regular interaction and collaboration.
+
+   一起调试项目、整理文档、维护设备、接待新朋友，都是参与社区的方式。<br/>
+   You can take part by debugging a project together, improving documentation, maintaining equipment or welcoming newcomers.
+
+   认证会员来自普通会员，具备一定的技术能力，高度认同社区文化，乐于分享，能与他人协作。<br/>
+   Certified members are regular members who have demonstrated technical skills, a strong commitment to our values, a willingness to share and the ability to work with others.
+
+   认证会员可加入 szdiy-dev 邮件列表，讨论、发起和参与社区项目，全天候使用 SZDIY Hackerspace，定期获取财务简报和社区发展计划，并对社区重要事项投票。<br/>
+   Certified members can join the szdiy-dev mailing list, discuss, initiate and participate in community projects, and access the SZDIY Hackerspace around the clock. They receive regular financial updates and community development plans and can vote on important community matters.
+
+   SZDIY Hackerspace 由认证会员共同出资筹建。认证会员有义务定期向社区捐赠。会费主要用于支付房租，以收支平衡为目标。<br/>
+   Certified members jointly funded the establishment of the SZDIY Hackerspace and are required to contribute regularly. Membership fees primarily cover rent. Our aim is to break even.
 
 ## How to Become a Certified Member 如何成为认证会员
 
 ### Applying for Certified Membership 提出认证会员申请
 
-1. 有两名会员推荐即可提出认证会员申请，由管理员发申请表给申请人填写。Get recommendations from two existing members: To begin the process of applying for certified membership, it is necessary to secure recommendations from two existing members. The recommendations will serve as an affirmation of your qualifications and suitability for certification. The application form will be provided by the administrator upon receipt of these recommendations.
+申请认证会员可任选以下一种方式。<br/>
+You can apply for certified membership in either of the following ways.
 
-2. 毛遂自荐：发送邮件到 SZDIY 管理员邮箱申请，管理员讨论后决定是否发申请表给申请人填写。Apply directly: Alternatively, you may initiate the application process by directly emailing the SZDIY administrator. Alternatively, you may apply directly by emailing the SZDIY administrators. The administrators will review the request and decide whether to send you an application form.
+1. 经两名会员推荐即可申请。管理员会向申请人发送申请表。<br/>
+   With recommendations from two members, you can apply for certification. The administrators will send you an application form.
 
+2. 也可以发邮件向管理员自荐（_szdiyadm[at]gmail.com_）。管理员讨论后决定是否发送申请表。<br/>
+   You can also apply directly by emailing the administrators at _szdiyadm[at]gmail.com_. They will discuss your request and decide whether to send you an application form.
+
+   自荐时，可以简单介绍你在做什么、参加过哪些社区活动，或希望和大家一起做些什么。<br/>
+   When you apply directly, feel free to tell us what you’re working on, which community activities you’ve joined, or what you’d like to do with others.
 
 ### Application Review 受理认证会员申请
 
-1. 如果申请人在社区表现符合社区的要求，由管理员同意则可通过其申请，并执行申请受理相关流程（确定捐献金额，添加至 dev 邮件组，etc.）。Approval: If the applicant's performance within the community meets the required criteria and is endorsed by the administrator, their application will be accepted. The subsequent steps for processing the application, such as determining the donation amount and adding them to the dev mailing list, will be carried out.
+1. 申请人在社区的表现符合要求，经管理员同意后即可通过申请。后续手续包括确定捐赠金额、加入 szdiy-dev 邮件列表等。<br/>
+   Applicants who meet the community’s requirements through their participation may be admitted with the administrators’ approval. The next steps include agreeing on a contribution amount and joining the szdiy-dev mailing list.
 
-2. 申请后两个月内仍无法符合社区要求，则由管理员驳回其申请。Rejection: In the event that the applicant is unable to meet the community requirements within two months of their application, the administrator will reject their application.
+2. 申请人自申请之日起两个月内仍未达到社区要求的，管理员将驳回申请。<br/>
+   The administrators will reject an application if the applicant has not met the community’s requirements within two months of applying.
 
 ### Ending Certified Membership 认证会员注销
 
-1. 认证会员对外发表有损社区言论后，管理员一致确认将终止其认证会员身份。Termination of Certified Membership: In the event that a certified member publicly expresses detrimental remarks towards the community, their Certified Membership may be revoked by unanimous agreement of the administrators.
+1. 认证会员对外发表有损社区言论，经管理员一致确认后，将终止其认证会员身份。<br/>
+   If the administrators unanimously confirm that a certified member has made public statements harmful to the community, that member’s certification will be revoked.
 
-2. 认证会员与社区失联超过两个月将会自动变为普通会员。Transition to Regular Membership: If a certified member loses contact with the community / is inactive and out of contact for a period exceeding two months, their membership will automatically transition to regular membership.
+2. 认证会员与社区失联超过两个月，将自动转为普通会员。<br/>
+   Certified members who lose contact with the community for more than two months automatically become regular members.
 
-3. 认证会员发邮件到 SZDIY 管理员邮箱主动注销。Voluntary Withdrawal: Certified Members may voluntarily withdraw by emailing the SZDIY administrators.
+3. 认证会员可发邮件给管理员（_szdiyadm[at]gmail.com_），主动注销认证会员身份。<br/>
+   Certified members may give up their certified status by emailing the administrators at _szdiyadm[at]gmail.com_.
