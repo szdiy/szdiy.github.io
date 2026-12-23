@@ -90,6 +90,7 @@ permalink: members
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [admin@soraharu.com](mailto:admin@soraharu.com)
 
  * yanminge(颜民革)
+ <br/><i class="fa fa-github" role="img" aria-label="GitHub"></i> <https://github.com/YanMinge>
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [guojia198769@gmail.com](mailto:guojia198769@gmail.com)
 
  * 梵迪
@@ -109,6 +110,7 @@ permalink: members
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [shawnsoundx@gmail.com](mailto:shawnsoundx@gmail.com)
 
  * 李鸷(鸟哥)
+ <br/><i class="fa fa-github" role="img" aria-label="GitHub"></i> <https://github.com/lz614>
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [lz614@163.com](mailto:lz614@163.com)
  
  * 山奈
@@ -123,6 +125,7 @@ permalink: members
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [charleslee.lyc@gmail.com](mailto:charleslee.lyc@gmail.com)
 
  * 周巍
+ <br/><i class="fa fa-github" role="img" aria-label="GitHub"></i> <https://github.com/Davidzw211>
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [zwdiyzw@163.com](mailto:zwdiyzw@163.com)
 </div>
 

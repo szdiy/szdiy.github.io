@@ -5,6 +5,8 @@ permalink: projects
 
 # Projects 项目
 
+* [3D 打印机固件更新 / 3D Printer USB Bootloader](https://github.com/YanMinge/udisk_bootloader): 让基于 LPC1768 的 3D 打印机从 U 盘读取并更新固件，写入后用 CRC32 校验。<br/>
+  A bootloader for LPC1768-based 3D printers that installs firmware from a USB drive and verifies it with CRC32 after writing.
 * [AirBoxnano](https://github.com/danfei/AirBoxnano): 使用 PMS5003S 传感器检测空气中的 PM2.5 和甲醛。<br/>
   An air quality monitor that uses a PMS5003S sensor to measure PM2.5 and formaldehyde levels.
 * [AMCC · Anders Ma Copter Control](https://github.com/andersma/amcc): 读取飞行器传感器数据，用三维飞机模型实时显示传感器板的姿态。<br/>
@@ -21,12 +23,16 @@ permalink: projects
   A device that cooks eggs by automatically moving them between boiling and cooler water.
 * [模拟软盘 / CH331A Floppy Emulator](https://github.com/yanranxiaoxi/Floppy-based-on-CH331A): 用 CH331A 和一颗 EEPROM 模拟软盘，容量为 32 KiB，板上带有写保护开关。另有一款把模拟软盘和[三口 USB 2.0 集线器](https://gitlab.soraharu.com/XiaoXi/Floppy-and-3-USB-2.0-Hub)做在同一块板上的设计。<br/>
   A 32 KiB floppy disk emulator built around a CH331A and an EEPROM, with a physical write-protect switch. A [variant](https://github.com/yanranxiaoxi/Floppy-and-3-USB-2.0-Hub) combines the floppy emulator and a three-port USB 2.0 hub on one board.
+* [捡球机器人 / Ball-Picking Robot](https://github.com/YanMinge/Raspi_Opencv_Picking_Robot): 树莓派用 OpenCV 按颜色找球，Makeblock Orion 控制机器人转向、靠近，再把球捡起来。<br/>
+  A Raspberry Pi uses OpenCV to locate a ball by color. A Makeblock Orion board steers the robot toward it and controls the pickup mechanism.
 * [Bike2Go](https://github.com/hutualive/bike2go-app): 共享单车原型的微信小程序客户端。<br/>
   A WeChat Mini Program for a bike-sharing prototype.
 * [博大精深 / Chinese HTML](https://gitlab.soraharu.com/XiaoXi/Chinese-HTML): 用中文标签和样式编写网页，再由 JavaScript 转换成浏览器能显示的 HTML。<br/>
   A JavaScript interpreter that turns Chinese tags and style declarations into a web page.
 * [claude-env-cleanup](https://github.com/pnedfff/claude-env-cleanup): 检查 macOS 上 Claude、CC Switch 等工具遗留文件的 Codex 技能。默认只读，经确认后可清理缓存和日志。<br/>
   A Codex skill that checks for files left behind by Claude, CC Switch and related tools on macOS. It runs in read-only mode by default and can remove caches and logs with your approval.
+* [Codey 实物编程 / Physical Programming for Codey](https://github.com/YanMinge/Physical_Programming_For_Codey): 把实体积木排成程序。树莓派通过摄像头识别积木的排列，生成 Python 代码并传给 Codey 运行。<br/>
+  Arrange physical blocks to write a program. A Raspberry Pi reads the layout with a camera, generates Python code and sends it to Codey to run.
 * [织码 / CoreWeave](https://github.com/danfei/CoreWeave): 受磁芯绳存储器启发，用穿线卡片输入字符和指令，由 RP2040 读取并显示计算过程。<br/>
   A hands-on computer inspired by core-rope memory. An RP2040 reads characters and instructions from wired cards and displays the computation.
 * [Custom-48](https://github.com/danfei/custom-48-keyboard): 一把带五向摇杆的 48 键机械键盘，摇杆可控制鼠标指针。<br/>
@@ -65,8 +71,14 @@ permalink: projects
   An Android app that translates speech between Chinese and English offline and sends subtitles to an LED matrix over Bluetooth Low Energy.
 * [磁悬浮 / Maglev](https://github.com/charles-lyc/maglev): 自制磁悬浮装置，通过速度反馈抑制振荡。<br/>
   A DIY magnetic levitation system that uses velocity feedback to damp oscillations.
+* Makeblock 串口工具 / Makeblock Serial Tools ([Firefly](https://github.com/YanMinge/firefly_upload) · [Neuron](https://github.com/YanMinge/neuron_firmware_upgrade)): 两款 Python 串口工具，分别用于向 Makeblock 设备上传文件和更新指定 Neuron 模块的固件。<br/>
+  Two Python serial tools for uploading files to Makeblock devices and updating the firmware of a selected Neuron module.
 * [Mi Pad 2 RTSP Monitor](https://github.com/danfei/mipad2-rtsp-monitor): 将旧款小米平板 2 改造成开机即全屏播放 RTSP 视频流的监视器。<br/>
   A Xiaomi Mi Pad 2 repurposed as a monitor that displays an RTSP video stream full-screen on startup.
+* [MM32 红外收发 / MM32 Infrared Transceiver](https://github.com/YanMinge/mm32_irmp_irsnd): 在 MM32 单片机上解码红外遥控信号，显示协议、地址和指令，也可按键发送红外信号。<br/>
+  An MM32 microcontroller decodes infrared remote signals, reports the protocol, address and command, and transmits infrared signals at the press of a button.
+* [MM32 电源管理板固件 / MM32 Power Hub Firmware](https://github.com/YanMinge/mm32_power_hub): 用 MM32 单片机监测电池电压和 USB 连接状态，处理按键开关机。<br/>
+  Firmware for an MM32 microcontroller that monitors battery voltage and USB connection status and handles power button presses.
 * [摩尔斯码温度计 / Morse Code Thermometer](https://github.com/atommann/temp2morse-led): 只用一颗 LED，以摩尔斯码闪出温度读数。<br/>
   A thermometer that flashes the temperature in Morse code using a single LED.
 * MotoDrive 双路电机驱动板 / MotoDrive: 可分别控制两台直流电机的驱动板，有 [L298N](https://gitlab.soraharu.com/XiaoXi/MotoDrive-L298N-Solution) 和 [MX1508](https://gitlab.soraharu.com/XiaoXi/MotoDrive-MX1508-Solution) 两种设计。<br/>
@@ -75,6 +87,8 @@ permalink: projects
   An ESP8266-based Geiger counter with a touchscreen and slots for two tubes. It accommodates several tube types.
 * [Orange Maze](https://github.com/szdiy/orange-maze): 用 Makeblock 套件搭建的平衡迷宫游戏。<br/>
   A balancing maze game built with Makeblock kits.
+* [PCB Assembly Map](https://github.com/Davidzw211/pcb-assembly-map): 用物料清单和贴片坐标生成离线交互式物料表及双面 PCB 位号图。点选元件可查规格，也可从物料表反查板上位置。<br/>
+  Generates an offline interactive BOM and printable assembly drawings for both sides of a PCB. Select a part on the board to see its specifications, or find it on the board from the parts list.
 * 绘图机器人 / Pen Plotter: 成员共同筹集零件并组装的绘图机器人。<br/>
   A pen plotter built by members who pooled resources to buy the parts.
 * [拼搭 / Pindar](https://github.com/charles-lyc/pindar): 将电源板、处理器板和功能板叠在一起，快速搭建电子原型。<br/>
@@ -91,12 +105,16 @@ permalink: projects
   A Raspberry Pi–controlled paper tape punch exhibited at Maker Faire 2023.
 * [Punched Tape Reader](https://github.com/szdiy/punch-tape-reader): 穿孔纸带读取器，曾在 2024 年 Maker Faire 展出。<br/>
   A punched tape reader exhibited at Maker Faire 2024.
+* [树莓派交通灯识别 / Raspberry Pi Traffic Light Detector](https://github.com/YanMinge/raspi_traffic-light-detector): 用 OpenCV 从摄像头画面中识别红、黄、绿灯，通过串口发送识别结果。<br/>
+  Uses OpenCV to detect red, yellow and green traffic lights in a live camera feed and sends the result over a serial port.
 * [RealSense Camera for ROS](https://github.com/BlazingForests/realsense_camera): 在 ROS 中读取 Intel RealSense 相机的彩色图像和深度图，生成三维点云。配套的 [Windows 工具](https://github.com/BlazingForests/realsense_camera_tools)可生成图像对齐所需的映射表。<br/>
   A ROS package that captures color and depth images from Intel RealSense cameras and generates 3D point clouds. The companion Windows tools generate lookup tables to align the images.
 * [Repofy](https://gitlab.soraharu.com/XiaoXi/repofy): 把 GitHub Releases 中的安装包整理成 APT 和 RPM 软件仓库，方便 Linux 用户安装和更新。<br/>
   A self-hosted service that turns packages from GitHub Releases into APT and RPM repositories for Linux users.
 * [Retro 1999](https://groups.google.com/g/szdiy/c/e9RQLofUMH0): 用 ThinkPad、Windows 98 和拨号网络重现 1999 年的上网体验。<br/>
   A recreation of dial-up internet access in 1999 using a ThinkPad running Windows 98.
+* [智能舵机 / Smart Servo](https://github.com/YanMinge/Smart_servo): 智能舵机固件，配有磁编码器模块、一拖四转接板的程序和机械臂测试工具。<br/>
+  Smart servo firmware with code for a magnetic encoder module and a four-port adapter board, plus a tool for testing a robotic arm.
 * [贴片电阻标签 / SMD Resistor Labels](https://github.com/atommann/smd_ptouch): 在 Linux 下按阻值批量生成标签，用兄弟 PT-1230PC 打印，方便整理贴片电阻样品册。<br/>
   A Linux tool that generates and prints resistor value labels in batches on a Brother PT-1230PC for organizing SMD resistor sample books.
 * [STM32 Mega Mini](https://gitlab.soraharu.com/XiaoXi/STM32-Mega-Mini-based-on-STM32F10xCxTx) ([GitHub](https://github.com/yanranxiaoxi/STM32-Mega-Mini-based-on-STM32F10xCxTx)): 一款紧凑的 STM32 开发板，已在多款 STM32F103 芯片上测试。<br/>
