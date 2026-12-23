@@ -1,5 +1,6 @@
 ---
 layout: page
+title: "Meetup 聚会"
 permalink: meetup
 ---
 
@@ -8,22 +9,24 @@ permalink: meetup
 ## Weekly Talks 主题分享
 
 周四聚会通常有技术分享，大家也可以自由交流。
-<br/>Thursday meetups usually include a technical talk and time for informal discussion.
+<br/><span lang="en">Thursday meetups usually include a technical talk and time for informal discussion.</span>
 
 没有安排主题分享的周四，大家也照常见面，做自己的项目，聊聊最近的发现。
-<br/>On Thursdays without a scheduled talk, we still meet to work on our projects and share what we’ve been exploring.
+<br/><span lang="en">On Thursdays without a scheduled talk, we still meet to work on our projects and share what we’ve been exploring.</span>
 
 聚会免费开放，时间和地点见[首页](/)。请查看[邮件列表](https://groups.google.com/g/szdiy)，了解近期主题及安排。
-<br/>Meetups are free and open to everyone. See the [homepage](/) for the time and location. Check the [mailing list](https://groups.google.com/g/szdiy) for upcoming topics and schedule updates.
+<br/><span lang="en">Meetups are free and open to everyone. See the [homepage](/) for the time and location. Check the [mailing list](https://groups.google.com/g/szdiy) for upcoming topics and schedule updates.</span>
 
 想分享一个技术话题？请看[如何参与](/participate#share-a-topic-主题分享)。
-<br/>Interested in giving a talk? See [Get Involved](/participate#share-a-topic-主题分享).
+<br/><span lang="en">Interested in giving a talk? See [Get Involved](/participate#share-a-topic-主题分享).</span>
 
 [Meetup Calendar 聚会日历](https://calendar.google.com/calendar/embed?src=1b1dd602b762014abe5ac8f1b8795549285a97dd8ef19c2358958a6adcfb8df5%40group.calendar.google.com&ctz=Asia%2FShanghai)
 
 <iframe src="https://calendar.google.com/calendar/embed?src=1b1dd602b762014abe5ac8f1b8795549285a97dd8ef19c2358958a6adcfb8df5%40group.calendar.google.com&ctz=Asia%2FShanghai" title="SZDIY 聚会日历 / SZDIY Meetup Calendar" style="border: 0; max-width: 100%;" width="640" height="480" frameborder="0" scrolling="no"></iframe>
 
 ## Past Meetups 往期记录
+
+<div class="table-container" role="region" aria-labelledby="past-meetups-往期记录" tabindex="0" markdown="block">
 
 | 日期 | 主题 | 分享者 | 奖项 |
 |-----|------|--------|------|
@@ -231,3 +234,5 @@ permalink: meetup
 | 4/24/2014 | 地铁掘进机刀具的破岩特性 | cmer | |
 | 2/13/2014 | 2013 年度总结及来年展望 | Nala Ginrut | |
 | 1/27/2013 | 开源机器人 | 张浩 | |
+
+</div>

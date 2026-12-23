@@ -1,5 +1,7 @@
 ---
 layout: page
+title: "社区众筹 3D 打印机上线记录"
+section: /tools
 permalink: printer
 ---
 

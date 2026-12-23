@@ -11,7 +11,7 @@
     <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
     <![endif]-->
 
-    <title>{{ site.title | default: site.github.repository_name }}</title>
+    <title>{% if page.url == "/" or page.title == nil %}{{ site.title | escape }}{% else %}{{ page.title | escape }} · {{ site.info.title | escape }}{% endif %}</title>
 
     <script>
       (function() {

@@ -22,6 +22,12 @@
 //   border-color: $tree-line-color;
 // }
 
+#sidebar .nav a[aria-current] {
+  color: $primary-yellow;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .tree li {
   margin:0;
   // padding:0 1em; /* indentation + .5em */

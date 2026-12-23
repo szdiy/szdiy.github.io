@@ -1,5 +1,7 @@
 ---
 layout: page
+section: /culture/
+title: "一个创客社区的成长历程"
 permalink: culture/szdiy_community_history
 ---
 

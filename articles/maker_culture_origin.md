@@ -1,5 +1,7 @@
 ---
 layout: page
+section: /culture/
+title: "追本溯源：什么是创客文化"
 permalink: culture/maker_culture_origin
 ---
 

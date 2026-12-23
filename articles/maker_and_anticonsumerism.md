@@ -1,5 +1,7 @@
 ---
 layout: page
+section: /culture/
+title: "创客文化与反消费主义"
 permalink: culture/maker_and_anticonsumerism
 ---
 
@@ -17,7 +19,7 @@ DIY是源于西方的一个概念，是Do It Yourself的缩写，意为自己动
 
 制作更有趣的东西逐渐成为了众多创客的追求，而是否使用现有的材料，或是减少消费来完成这一目标却成了次要考虑的内容。创客的阵营似乎开始有了一个明显的分野，欧洲的创客/黑客社区由于其政治倾向（在这些国家/地区各种社区带有政治倾向是非常普遍的事），通常会较强烈地[钟情于反消费主义](http://www.digicult.it/digimag/issue-036/ludic-technology-hacker-space-festival/)。当然这种生活态度并非来自于强自伪装，而是长久的社区文化积淀的结果。
 
-奥地利维也纳的[monocrom](https://en.wikipedia.org/wiki/Monochrom)带有某种激进的反大公司主义倾向（[anti-corperate activism](https://en.wikipedia.org/wiki/Anti-corporate_activism)）（当然您会看到在wiki页面上它是与反消费主义相关的），不过这不代表他们会去为非作歹，这只是一种态度以及引领hacking的精神；意大利南部的[Dyne社区](http://www.dyne.org/mission/)坚守GPL和黑客伦理，他们捣鼓GNU/Linux系统并且试图让它在老硬件设备上跑起来，他们的口号是“Stop consumerism! optimize your resources！”；[ASCII](http://scii.nl/)是位于阿姆斯特丹的hacklabs，单是看他们社区的名称和网站照片就能感受到浓烈的复古风格和反消费倾向。
+奥地利维也纳的[monocrom](https://en.wikipedia.org/wiki/Monochrom)带有某种激进的反大公司主义倾向（[anti-corperate activism](https://en.wikipedia.org/wiki/Anti-corporate_activism)）（当然您会看到在wiki页面上它是与反消费主义相关的），不过这不代表他们会去为非作歹，这只是一种态度以及引领hacking的精神；意大利南部的[Dyne社区](https://dyne.org/)坚守GPL和黑客伦理，他们捣鼓GNU/Linux系统并且试图让它在老硬件设备上跑起来，他们的口号是“Stop consumerism! optimize your resources！”；[ASCII](http://scii.nl/)是位于阿姆斯特丹的hacklabs，单是看他们社区的名称和网站照片就能感受到浓烈的复古风格和反消费倾向。
 
 美国的情形则不尽相同，原因是消费主义在这个国家几乎成了一种下意识，单从其社会普遍现状就能看出端倪，大排量汽车、快速更新换代的电子设备、习惯成自然的大数额信用卡透支……构成了众所周知的美国式生活榜样。19世纪末美国的经济复苏唤醒了现代消费主义浪潮，从一开始在上流社會兴起“炫耀式消费”到20世纪20年代开始的“大众消费”，消费主义在美国已经兴盛了20多年。位于硅谷的[Hackdojo](http://www.hackerdojo.com/)被认为是消费主义Hackerspace的典型。它举办许多日常活动，包括各种party和hackathon，还能提供咖啡、烤肉、100M光纤的免费上网等诸多服务。不得不提的是它100美金一月的会费，但对于硅谷的IT精英们来说，花这点小钱业余时间玩技术交朋友似乎没什么需要犹豫的。
 

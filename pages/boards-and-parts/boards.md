@@ -1,5 +1,7 @@
 ---
 layout: page
+title: "Boards 电路板"
+section: /tools
 permalink: boards-and-parts/boards
 ---
 

@@ -2,6 +2,7 @@ theme: jekyll-theme-architect
 
 # head
 title: 深圳DIY - SZDIY Community
+lang: zh-CN
 
 # sidebar header
 info:
@@ -36,7 +37,7 @@ sidebar:
       link: /history
 
     - title: Culture 社区文化
-      link: /culture
+      link: /culture/
 
     - title: Sponsors 赞助
       link: /sponsors

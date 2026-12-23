@@ -77,24 +77,23 @@ a {
 /* 主内容区域链接样式 */
 #main-content a {
   position: relative;
-  color: $link-color;
+  color: #805600;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
   font-weight: 500;
   transition: all 0.3s ease;
-  
+
   &::after {
-    background: linear-gradient(90deg, $link-color, $dark-yellow);
-    height: 1px;
-    bottom: -1px;
+    display: none;
   }
-  
-  &:hover {
-    color: $link-hover-color;
-    transform: translateY(-1px);
-    text-shadow: 0 2px 8px rgba(255, 215, 0, 0.4);
-    
-    &::after {
-      background: linear-gradient(90deg, $primary-yellow, $secondary-yellow);
-    }
+
+  &:hover, &:focus-visible {
+    color: #593b00;
+    text-decoration-thickness: 2px;
+  }
+
+  &:focus-visible {
+    outline-color: currentColor;
   }
 }
 

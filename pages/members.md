@@ -1,15 +1,16 @@
 ---
 layout: page
+title: "Certified Members 认证会员"
 permalink: members
 ---
 
 # Certified Members 认证会员
 
 认证会员的权利、义务及申请方式，详见[会员制度](/membership)。
-<br/>See our [membership policy](/membership) for certified members’ rights and responsibilities and how to apply.
+<br/><span lang="en">See our [membership policy](/membership) for certified members’ rights and responsibilities and how to apply.</span>
 
 **\*** 表示管理员，**$** 表示社区财务。
-<br/>**\*** indicates an administrator, and **$** indicates the community treasurer.
+<br/><span lang="en">**\*** indicates an administrator, and **$** indicates the community treasurer.</span>
 
 <div class="member-list" markdown="1">
 

@@ -7,7 +7,7 @@
     <li>
 
       {% if item.link %}
-        <a href="{{ item.link | relative_url }}">{{item.title}}</a>
+        <a href="{{ item.link | relative_url }}"{% if item.link == page.url %} aria-current="page"{% elsif item.link == page.section %} aria-current="location"{% endif %}>{{item.title}}</a>
       {% else %}
         <span>{{ item.title }}</span>
       {% endif %}
