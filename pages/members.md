@@ -37,6 +37,7 @@ permalink: members
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [253646095@qq.com](mailto:253646095@qq.com)
 
  * DanDan Zhou(DD)
+ <br/><i class="fa fa-github" role="img" aria-label="GitHub"></i> <https://github.com/BlazingForests>
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [blazing.forests@gmail.com](mailto:blazing.forests@gmail.com)
 
  * _**dan(哥伦布) \***_
@@ -95,6 +96,8 @@ permalink: members
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [fandi@build8.com](mailto:fandi@build8.com)
 
  * 方俊骅
+ <br/><i class="fa fa-home" role="img" aria-label="个人网站 / Website"></i> <https://www.felix-fang.life>
+ <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [fastestfelix@outlook.com](mailto:fastestfelix@outlook.com)
 
  * 郭亚超
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [465449536@qq.com](mailto:465449536@qq.com)
