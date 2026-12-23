@@ -1,18 +1,8 @@
 source 'https://rubygems.org'
 
-# Fix for Ruby 3.3+ compatibility with Jekyll 3.9.3
-require 'logger'
-module LoggerPatch
-  def level
-    @level_override ||= {}
-    @level_override[Fiber.current] || @level
-  end
-end
-Logger.prepend(LoggerPatch)
-
-gem 'github-pages', group: :jekyll_plugins
-
-gem "jekyll-theme-architect"
-gem 'jekyll-loading-lazy'
-
-gem "webrick", "~> 1.8"
+# Match the Jekyll series used by GitHub Pages for local builds.
+gem 'jekyll', '~> 3.10.0'
+gem 'kramdown-parser-gfm', '~> 1.1'
+gem 'jekyll-theme-architect', '~> 0.2.0'
+gem 'jekyll-loading-lazy', '~> 0.1.1'
+gem 'webrick', '~> 1.8'
