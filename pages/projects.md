@@ -9,16 +9,22 @@ permalink: projects
   An air quality monitor that uses a PMS5003S sensor to measure PM2.5 and formaldehyde levels.
 * [AMCC · Anders Ma Copter Control](https://github.com/andersma/amcc): 读取飞行器传感器数据，用三维飞机模型实时显示传感器板的姿态。<br/>
   A tool that reads aircraft sensor data and displays the sensor board’s orientation in real time using a 3D aircraft model.
+* [AntiKeyRepetition](https://gitlab.soraharu.com/XiaoXi/AntiKeyRepetition.h) ([GitHub](https://github.com/yanranxiaoxi/AntiKeyRepetition.h)): 一个 Arduino 按键库，无需调用 `delay()` 就能避免按键重复触发。<br/>
+  An Arduino library that prevents repeated button triggers without using `delay()`.
+* [Arduino 舵机门锁 / Arduino Servo Door Lock](https://gitlab.soraharu.com/XiaoXi/Arduino-based-Multi-way-Door-Lock): 用舵机驱动的门锁原型，可通过 RFID 卡、红外遥控器或 433 MHz 遥控器控制。<br/>
+  An Arduino door lock prototype driven by a servo and controlled by RFID cards, infrared remotes or 433 MHz remotes.
 * [ARTEC AM21](https://github.com/danfei/artec-am21): 让 ARTEC AM21 串口鼠标在 Windows 95 下工作的工具，附 DOS 和 Linux 诊断程序。<br/>
   A utility for using the ARTEC AM21 serial mouse with Windows 95, with diagnostic tools for DOS and Linux.
 * [Artanis](https://www.gnu.org/software/artanis/): 用 Scheme 编写的高性能单体式 Web 框架。<br/>
   A fast, monolithic web framework written in Scheme.
 * 自动煮蛋器 / Automatic Egg Cooker: 在沸水和较凉的水之间交替转移鸡蛋，自动完成周期性烹饪。<br/>
   A device that cooks eggs by automatically moving them between boiling and cooler water.
-* [模拟软盘 / CH331A Floppy Emulator](https://github.com/yanranxiaoxi/Floppy-based-on-CH331A): 用 CH331A 和一颗 EEPROM 模拟软盘，容量为 32 KiB，板上带有写保护开关。<br/>
-  A 32 KiB floppy disk emulator built around a CH331A and an EEPROM, with a physical write-protect switch.
+* [模拟软盘 / CH331A Floppy Emulator](https://github.com/yanranxiaoxi/Floppy-based-on-CH331A): 用 CH331A 和一颗 EEPROM 模拟软盘，容量为 32 KiB，板上带有写保护开关。另有一款把模拟软盘和[三口 USB 2.0 集线器](https://gitlab.soraharu.com/XiaoXi/Floppy-and-3-USB-2.0-Hub)做在同一块板上的设计。<br/>
+  A 32 KiB floppy disk emulator built around a CH331A and an EEPROM, with a physical write-protect switch. A [variant](https://github.com/yanranxiaoxi/Floppy-and-3-USB-2.0-Hub) combines the floppy emulator and a three-port USB 2.0 hub on one board.
 * [Bike2Go](https://github.com/hutualive/bike2go-app): 共享单车原型的微信小程序客户端。<br/>
   A WeChat Mini Program for a bike-sharing prototype.
+* [博大精深 / Chinese HTML](https://gitlab.soraharu.com/XiaoXi/Chinese-HTML): 用中文标签和样式编写网页，再由 JavaScript 转换成浏览器能显示的 HTML。<br/>
+  A JavaScript interpreter that turns Chinese tags and style declarations into a web page.
 * [claude-env-cleanup](https://github.com/pnedfff/claude-env-cleanup): 检查 macOS 上 Claude、CC Switch 等工具遗留文件的 Codex 技能。默认只读，经确认后可清理缓存和日志。<br/>
   A Codex skill that checks for files left behind by Claude, CC Switch and related tools on macOS. It runs in read-only mode by default and can remove caches and logs with your approval.
 * [织码 / CoreWeave](https://github.com/danfei/CoreWeave): 受磁芯绳存储器启发，用穿线卡片输入字符和指令，由 RP2040 读取并显示计算过程。<br/>
@@ -53,6 +59,8 @@ permalink: projects
   An experiment with iBeacon Bluetooth beacons in a WeChat Mini Program.
 * [InkPanel](https://github.com/lessonwill/inkpanel): 把 Kindle Paperwhite 3 改成墨水屏看板，显示天气、日历和 NAS 状态。<br/>
   A Kindle Paperwhite 3 repurposed as an e-ink dashboard for weather, calendar events and NAS status.
+* [InteractiveHtmlBom 中文版](https://gitlab.soraharu.com/XiaoXi/InteractiveHtmlBom) ([GitHub](https://github.com/yanranxiaoxi/InteractiveHtmlBom)): 从嘉立创 EDA 导出的 PCB 文件生成交互式物料清单，方便焊接时查找元件位置。<br/>
+  A Chinese edition of Interactive HTML BOM that generates an interactive parts list from EasyEDA board files to help locate components during assembly.
 * [LiveSub BLE · SZDIY Edition](https://github.com/danfei/livesub-ble-led): 在 Android 手机上离线进行中英双向语音翻译，通过低功耗蓝牙将字幕发送到 LED 点阵屏。<br/>
   An Android app that translates speech between Chinese and English offline and sends subtitles to an LED matrix over Bluetooth Low Energy.
 * [磁悬浮 / Maglev](https://github.com/charles-lyc/maglev): 自制磁悬浮装置，通过速度反馈抑制振荡。<br/>
@@ -61,6 +69,10 @@ permalink: projects
   A Xiaomi Mi Pad 2 repurposed as a monitor that displays an RTSP video stream full-screen on startup.
 * [摩尔斯码温度计 / Morse Code Thermometer](https://github.com/atommann/temp2morse-led): 只用一颗 LED，以摩尔斯码闪出温度读数。<br/>
   A thermometer that flashes the temperature in Morse code using a single LED.
+* MotoDrive 双路电机驱动板 / MotoDrive: 可分别控制两台直流电机的驱动板，有 [L298N](https://gitlab.soraharu.com/XiaoXi/MotoDrive-L298N-Solution) 和 [MX1508](https://gitlab.soraharu.com/XiaoXi/MotoDrive-MX1508-Solution) 两种设计。<br/>
+  A dual-channel board for controlling two DC motors independently, with designs based on the [L298N](https://github.com/yanranxiaoxi/MotoDrive-L298N-Solution) and [MX1508](https://github.com/yanranxiaoxi/MotoDrive-MX1508-Solution).
+* [双管 Wi-Fi 盖革计数器 / MWGC-2T](https://gitlab.soraharu.com/XiaoXi/Multi-adaptation-Wi-Fi-Geiger-Counter-Double-Tube-Type) ([GitHub](https://github.com/yanranxiaoxi/Multi-adaptation-Wi-Fi-Geiger-Counter-Double-Tube-Type)): 基于 ESP8266 的盖革计数器，带触摸屏，可安装两支计数管，支持多种管型。<br/>
+  An ESP8266-based Geiger counter with a touchscreen and slots for two tubes. It accommodates several tube types.
 * [Orange Maze](https://github.com/szdiy/orange-maze): 用 Makeblock 套件搭建的平衡迷宫游戏。<br/>
   A balancing maze game built with Makeblock kits.
 * 绘图机器人 / Pen Plotter: 成员共同筹集零件并组装的绘图机器人。<br/>
@@ -81,10 +93,14 @@ permalink: projects
   A punched tape reader exhibited at Maker Faire 2024.
 * [RealSense Camera for ROS](https://github.com/BlazingForests/realsense_camera): 在 ROS 中读取 Intel RealSense 相机的彩色图像和深度图，生成三维点云。配套的 [Windows 工具](https://github.com/BlazingForests/realsense_camera_tools)可生成图像对齐所需的映射表。<br/>
   A ROS package that captures color and depth images from Intel RealSense cameras and generates 3D point clouds. The companion Windows tools generate lookup tables to align the images.
+* [Repofy](https://gitlab.soraharu.com/XiaoXi/repofy): 把 GitHub Releases 中的安装包整理成 APT 和 RPM 软件仓库，方便 Linux 用户安装和更新。<br/>
+  A self-hosted service that turns packages from GitHub Releases into APT and RPM repositories for Linux users.
 * [Retro 1999](https://groups.google.com/g/szdiy/c/e9RQLofUMH0): 用 ThinkPad、Windows 98 和拨号网络重现 1999 年的上网体验。<br/>
   A recreation of dial-up internet access in 1999 using a ThinkPad running Windows 98.
 * [贴片电阻标签 / SMD Resistor Labels](https://github.com/atommann/smd_ptouch): 在 Linux 下按阻值批量生成标签，用兄弟 PT-1230PC 打印，方便整理贴片电阻样品册。<br/>
   A Linux tool that generates and prints resistor value labels in batches on a Brother PT-1230PC for organizing SMD resistor sample books.
+* [STM32 Mega Mini](https://gitlab.soraharu.com/XiaoXi/STM32-Mega-Mini-based-on-STM32F10xCxTx) ([GitHub](https://github.com/yanranxiaoxi/STM32-Mega-Mini-based-on-STM32F10xCxTx)): 一款紧凑的 STM32 开发板，已在多款 STM32F103 芯片上测试。<br/>
+  A compact development board tested with several STM32F103 microcontrollers.
 * [SZDIY Party Online Minetest](https://groups.google.com/g/szdiy/c/ruDcrQbFxks): SZDIY 在 Minetest 中举办的线上聚会。<br/>
   An online SZDIY gathering in Minetest.
 * [szdiy7thduino](https://sites.google.com/site/atommann2/szdiy-projects/szdiy7thduino?authuser=0): SZDIY 七周年纪念电路板。<br/>
@@ -95,10 +111,14 @@ permalink: projects
   A DIY keyboard.
 * [TODO](https://groups.google.com/g/szdiy/c/VhhY53n2LFQ): 终端风格的待办事项工具。<br/>
   A terminal-style to-do list.
+* Uno 系列开发板 / Uno Development Boards: 采用 Uno 板型的三款开发板，分别使用 [STC8](https://gitlab.soraharu.com/XiaoXi/8051-Uno-Development-Board-based-on-STC8G-and-STC8H)、[AVR](https://gitlab.soraharu.com/XiaoXi/Arduino-Uno-Development-Board-based-on-LGT8Fx8P-and-ATMEGAx8PB) 兼容芯片和 [STM32F0](https://gitlab.soraharu.com/XiaoXi/STM32-Uno-based-on-STM32F0xxKxTx) 系列单片机。<br/>
+  Three Uno-format development boards built around [STC8](https://github.com/yanranxiaoxi/8051-Uno-Development-Board-based-on-STC8G-and-STC8H), [AVR](https://github.com/yanranxiaoxi/Arduino-Uno-Development-Board-based-on-LGT8Fx8P-and-ATMEGAx8PB)-compatible and [STM32F0](https://github.com/yanranxiaoxi/STM32-Uno-based-on-STM32F0xxKxTx) microcontrollers.
 * [USBcablecracker](https://github.com/szdiy/USBcablecracker): 测量 USB 线缆电阻的设备。<br/>
   A device for measuring the resistance of USB cables.
 * USBtiny 红外接收器 / USBtiny IR Receiver: 用电视遥控器在 Ubuntu 上控制鼠标指针的 USB 红外接收器原型。<br/>
   A USB infrared receiver prototype for moving the mouse pointer in Ubuntu with a TV remote.
+* [离线语音小球灯 / Voice-Controlled Ball Light](https://gitlab.soraharu.com/XiaoXi/Offline-Voice-Control-Smart-Ball-Light) ([GitHub](https://github.com/yanranxiaoxi/Offline-Voice-Control-Smart-Ball-Light)): 给藤编小球灯装上离线语音模块，用语音控制 RGB 灯光。<br/>
+  A woven ball lamp fitted with a voice module that controls the RGB lighting without an internet connection.
 * [Voice MT](https://github.com/lessonwill/voice-mt): 在树莓派 5 上离线识别和翻译中英文语音，在终端实时显示原文和译文。<br/>
   An offline interpreter for Raspberry Pi 5 that displays live Chinese and English transcripts and translations in a terminal.
 * [window-clock](https://github.com/szdiy/window-clock): 安装在窗户上的 LED 时钟。<br/>
