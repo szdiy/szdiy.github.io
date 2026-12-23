@@ -7,16 +7,24 @@ permalink: projects
 
 * [AirBoxnano](https://github.com/danfei/AirBoxnano): 使用 PMS5003S 传感器检测空气中的 PM2.5 和甲醛。<br/>
   An air quality monitor that uses a PMS5003S sensor to measure PM2.5 and formaldehyde levels.
+* [AMCC · Anders Ma Copter Control](https://github.com/andersma/amcc): 读取飞行器传感器数据，用三维飞机模型实时显示传感器板的姿态。<br/>
+  A tool that reads aircraft sensor data and displays the sensor board’s orientation in real time using a 3D aircraft model.
 * [ARTEC AM21](https://github.com/danfei/artec-am21): 让 ARTEC AM21 串口鼠标在 Windows 95 下工作的工具，附 DOS 和 Linux 诊断程序。<br/>
   A utility for using the ARTEC AM21 serial mouse with Windows 95, with diagnostic tools for DOS and Linux.
 * [Artanis](https://www.gnu.org/software/artanis/): 用 Scheme 编写的高性能单体式 Web 框架。<br/>
   A fast, monolithic web framework written in Scheme.
 * 自动煮蛋器 / Automatic Egg Cooker: 在沸水和较凉的水之间交替转移鸡蛋，自动完成周期性烹饪。<br/>
   A device that cooks eggs by automatically moving them between boiling and cooler water.
+* [模拟软盘 / CH331A Floppy Emulator](https://github.com/yanranxiaoxi/Floppy-based-on-CH331A): 用 CH331A 和一颗 EEPROM 模拟软盘，容量为 32 KiB，板上带有写保护开关。<br/>
+  A 32 KiB floppy disk emulator built around a CH331A and an EEPROM, with a physical write-protect switch.
+* [Bike2Go](https://github.com/hutualive/bike2go-app): 共享单车原型的微信小程序客户端。<br/>
+  A WeChat Mini Program for a bike-sharing prototype.
 * [织码 / CoreWeave](https://github.com/danfei/CoreWeave): 受磁芯绳存储器启发，用穿线卡片输入字符和指令，由 RP2040 读取并显示计算过程。<br/>
   A hands-on computer inspired by core-rope memory. An RP2040 reads characters and instructions from wired cards and displays the computation.
 * [Custom-48](https://github.com/danfei/custom-48-keyboard): 一把带五向摇杆的 48 键机械键盘，摇杆可控制鼠标指针。<br/>
   A 48-key mechanical keyboard with a five-way joystick for controlling the mouse pointer.
+* [桌面不间断电源 / Desktop UPS](https://github.com/yanranxiaoxi/Portable-Desktop-Uninterruptible-Power-Supply): 为树莓派等低功耗设备设计的便携式不间断电源。<br/>
+  A portable uninterruptible power supply for low-power devices such as the Raspberry Pi.
 * [DIYduino](https://github.com/szdiy/DIYduino): 供初学者练习焊接的电路板，采用直插式元件。<br/>
   A board with through-hole components, including DIP packages, for beginners to practise soldering.
 * [dun](https://github.com/szdiy/dun): 探索远程读取社区空间的机械水表，记录每日用水量。<br/>
@@ -33,26 +41,46 @@ permalink: projects
   A phone that lets you dial by pressing a photo button.
 * [Game of Life](https://sites.google.com/site/atommann2/szdiy-projects/game-of-life?authuser=0): 在深圳大学的一次黑客马拉松上制作的生命游戏。<br/>
   A Game of Life project created at a hackathon at Shenzhen University.
+* [环宇寻声 / GlobeSound](https://github.com/iamsk/globesound): 转动实体地球仪，让想听的地区朝上，就能收听当地电台。<br/>
+  Turn a globe to listen to radio stations from the region facing up.
+* [HAX Pong](https://github.com/atommann/haxpong): 把 HAX 标志做成一块可以玩 Pong 的电路板。<br/>
+  A circuit board shaped like the HAX logo that plays Pong.
 * 自酿啤酒与发酵箱温度监测 / Homebrewing & Fermentation Temperature Monitoring: 在柴火自酿啤酒，记录并绘制发酵箱冰块一侧的温度变化。<br/>
   Homebrewing at Chaihuo, with temperature readings logged and plotted on the ice side of the fermentation chamber.
+* [LabZero iBeacon](https://github.com/yangchengwork/labzero_diy): 在微信小程序中试用 iBeacon 蓝牙信标的实验项目。<br/>
+  An experiment with iBeacon Bluetooth beacons in a WeChat Mini Program.
+* [InkPanel](https://github.com/lessonwill/inkpanel): 把 Kindle Paperwhite 3 改成墨水屏看板，显示天气、日历和 NAS 状态。<br/>
+  A Kindle Paperwhite 3 repurposed as an e-ink dashboard for weather, calendar events and NAS status.
 * [LiveSub BLE · SZDIY Edition](https://github.com/danfei/livesub-ble-led): 在 Android 手机上离线进行中英双向语音翻译，通过低功耗蓝牙将字幕发送到 LED 点阵屏。<br/>
   An Android app that translates speech between Chinese and English offline and sends subtitles to an LED matrix over Bluetooth Low Energy.
+* [磁悬浮 / Maglev](https://github.com/charles-lyc/maglev): 自制磁悬浮装置，通过速度反馈抑制振荡。<br/>
+  A DIY magnetic levitation system that uses velocity feedback to damp oscillations.
 * [Mi Pad 2 RTSP Monitor](https://github.com/danfei/mipad2-rtsp-monitor): 将旧款小米平板 2 改造成开机即全屏播放 RTSP 视频流的监视器。<br/>
   A Xiaomi Mi Pad 2 repurposed as a monitor that displays an RTSP video stream full-screen on startup.
+* [摩尔斯码温度计 / Morse Code Thermometer](https://github.com/atommann/temp2morse-led): 只用一颗 LED，以摩尔斯码闪出温度读数。<br/>
+  A thermometer that flashes the temperature in Morse code using a single LED.
 * [Orange Maze](https://github.com/szdiy/orange-maze): 用 Makeblock 套件搭建的平衡迷宫游戏。<br/>
   A balancing maze game built with Makeblock kits.
 * 绘图机器人 / Pen Plotter: 成员共同筹集零件并组装的绘图机器人。<br/>
   A pen plotter built by members who pooled resources to buy the parts.
+* [拼搭 / Pindar](https://github.com/charles-lyc/pindar): 将电源板、处理器板和功能板叠在一起，快速搭建电子原型。<br/>
+  A modular electronics kit with stackable power, processor and peripheral boards for rapid prototyping.
+* [PiTrans](https://github.com/charles-lyc/pi_trans): 用树莓派实时生成中英双语字幕，同一局域网内的听众可用手机查看。<br/>
+  A Raspberry Pi generates live Chinese and English captions that people on the same network can read on their phones.
 * [PixelBridge](https://github.com/danfei/PixelBridge): 基于 ESP32-S3 的 64 × 64 LED 点阵时钟，可自动调节亮度、显示生日提醒和串口消息。<br/>
   An ESP32-S3 clock with a 64 × 64 LED matrix, automatic brightness adjustment, birthday reminders and messages over serial ports.
 * [POLASCII](https://github.com/szdiy/polascii): 能打印照片二维码的 ASCII 相机。<br/>
   An ASCII camera that prints a QR code for each image.
+* [脉搏打印机 / Pulse Printer](https://github.com/szdiy/pulse_printer): 手指按住传感器约十秒，热敏打印机会打印一张脉搏波形图。曾在 2024 年 Maker Faire 展出。<br/>
+  Hold a finger on the sensor for about ten seconds to get a thermal printout of your pulse waveform. Exhibited at Maker Faire 2024.
 * [Punched Tape Printer](https://groups.google.com/g/szdiy/c/e9RQLofUMH0): 用树莓派控制的穿孔纸带打印机，曾在 2023 年 Maker Faire 展出。<br/>
   A Raspberry Pi–controlled paper tape punch exhibited at Maker Faire 2023.
 * [Punched Tape Reader](https://github.com/szdiy/punch-tape-reader): 穿孔纸带读取器，曾在 2024 年 Maker Faire 展出。<br/>
   A punched tape reader exhibited at Maker Faire 2024.
 * [Retro 1999](https://groups.google.com/g/szdiy/c/e9RQLofUMH0): 用 ThinkPad、Windows 98 和拨号网络重现 1999 年的上网体验。<br/>
   A recreation of dial-up internet access in 1999 using a ThinkPad running Windows 98.
+* [贴片电阻标签 / SMD Resistor Labels](https://github.com/atommann/smd_ptouch): 在 Linux 下按阻值批量生成标签，用兄弟 PT-1230PC 打印，方便整理贴片电阻样品册。<br/>
+  A Linux tool that generates and prints resistor value labels in batches on a Brother PT-1230PC for organizing SMD resistor sample books.
 * [SZDIY Party Online Minetest](https://groups.google.com/g/szdiy/c/ruDcrQbFxks): SZDIY 在 Minetest 中举办的线上聚会。<br/>
   An online SZDIY gathering in Minetest.
 * [szdiy7thduino](https://sites.google.com/site/atommann2/szdiy-projects/szdiy7thduino?authuser=0): SZDIY 七周年纪念电路板。<br/>
@@ -67,8 +95,12 @@ permalink: projects
   A device for measuring the resistance of USB cables.
 * USBtiny 红外接收器 / USBtiny IR Receiver: 用电视遥控器在 Ubuntu 上控制鼠标指针的 USB 红外接收器原型。<br/>
   A USB infrared receiver prototype for moving the mouse pointer in Ubuntu with a TV remote.
+* [Voice MT](https://github.com/lessonwill/voice-mt): 在树莓派 5 上离线识别和翻译中英文语音，在终端实时显示原文和译文。<br/>
+  An offline interpreter for Raspberry Pi 5 that displays live Chinese and English transcripts and translations in a terminal.
 * [window-clock](https://github.com/szdiy/window-clock): 安装在窗户上的 LED 时钟。<br/>
   LED clocks mounted on windows.
+* [xping](https://github.com/bopjiang/xping): 用 Go 编写的网络诊断工具，分别统计 DNS 解析和 TCP 连接耗时。<br/>
+  A network diagnostic tool written in Go that reports DNS lookup and TCP connection times separately.
 
 ## Community Infrastructure 社区基础设施
 
