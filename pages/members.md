@@ -94,6 +94,10 @@ permalink: members
  <br/><i class="fa fa-github" role="img" aria-label="GitHub"></i> <https://github.com/YanMinge>
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [guojia198769@gmail.com](mailto:guojia198769@gmail.com)
 
+ * Yuuki
+ <br/><i class="fa fa-github" role="img" aria-label="GitHub"></i> <https://github.com/fuyueagain>
+ <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [1160503105@qq.com](mailto:1160503105@qq.com)
+
  * 梵迪
  <br/><i class="fa fa-envelope-o" role="img" aria-label="电子邮箱 / Email"></i> [fandi@build8.com](mailto:fandi@build8.com)
 
