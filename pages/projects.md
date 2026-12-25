@@ -38,6 +38,8 @@ permalink: projects
   <span lang="en">A hands-on computer inspired by core-rope memory. An RP2040 reads characters and instructions from wired cards and displays the computation.</span>
 * [Custom-48](https://github.com/danfei/custom-48-keyboard): 一把带五向摇杆的 48 键机械键盘，摇杆可控制鼠标指针。<br/>
   <span lang="en">A 48-key mechanical keyboard with a five-way joystick for controlling the mouse pointer.</span>
+* [赛博魔方 / Cyber Magic Cube](https://github.com/lz614/syber-magic-cube): 鸟哥用六块 64×64 全彩 LED 点阵屏做成的电子魔方，可用蓝牙遥控器操作，支持二阶、三阶魔方模式和字幕显示。曾在 2026 年深圳 Maker Faire 展出。<br/>
+  <span lang="en">Built by 鸟哥 (lz614) with six 64×64 RGB LED panels, this electronic puzzle cube supports 2×2 and 3×3 modes, text display and Bluetooth remote control. Exhibited at Maker Faire Shenzhen 2026.</span>
 * [桌面不间断电源 / Desktop UPS](https://github.com/yanranxiaoxi/Portable-Desktop-Uninterruptible-Power-Supply): 为树莓派等低功耗设备设计的便携式不间断电源。<br/>
   <span lang="en">A portable uninterruptible power supply for low-power devices such as the Raspberry Pi.</span>
 * [DIYduino](https://github.com/szdiy/DIYduino): 供初学者练习焊接的电路板，采用直插式元件。<br/>
