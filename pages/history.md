@@ -174,5 +174,12 @@ permalink: history
 <br/><span lang="en">January 11, 2025 — SZDIY moved from Room 314-P to Room 314-E. The SZDIY renovation crew completed the basic fit-out.</span>
 </div>
 
+<div class="history-photo" markdown="block">
+<a href="/assets/images/20261226_certified_members.jpg"><img src="/assets/images/20261226_certified_members.jpg" alt="SZDIY 首次认证会员大会合影 / Group photo at SZDIY’s first General Meeting of Certified Members" width="2400" height="1800" loading="lazy" style="aspect-ratio: 16 / 9; object-fit: cover; object-position: center 80%;" /></a>
+
+2026 年 12 月 26 日，SZDIY 首次认证会员大会顺利召开。
+<br/><span lang="en">December 26, 2026 — SZDIY held its first General Meeting of Certified Members.</span>
+</div>
+
 如果你有 SZDIY 的老照片、项目资料，或发现记录有误，欢迎联系[管理员](mailto:szdiyadm@gmail.com)，或在 [GitHub](https://github.com/szdiy/szdiy.github.io) 上提交补充和更正。
 <br/><span lang="en">If you have old SZDIY photos or project records, or spot an error, please contact the [administrators](mailto:szdiyadm@gmail.com) or contribute an update on [GitHub](https://github.com/szdiy/szdiy.github.io).</span>

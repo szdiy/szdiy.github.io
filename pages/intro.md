@@ -35,6 +35,7 @@ permalink: intro
 * 2023-04-15 SZDIY 恢复每周一次的线下聚会，时间为周六下午。
 * 2023-12-07 SZDIY 在香港科技大学产学研大楼 314-P 室重建实体空间，恢复周四晚聚会。
 * 2025-01-11 SZDIY 从 314-P 室搬到同楼的 314-E 室。
+* 2026-12-26 SZDIY 首次认证会员大会顺利召开。
 * <span lang="en">2009-04-19 SZDIY marks its anniversary on the day its mailing list was set up.</span>
 * <span lang="en">2011-08-11 Chaihuo MakerSpace provided a fixed gathering place for SZDIY every Thursday evening (until April 8, 2014).</span>
 * <span lang="en">2012-04-08 SZDIY took part in the Shenzhen Mini Maker Faire.</span>
@@ -49,3 +50,4 @@ permalink: intro
 * <span lang="en">2023-04-15 SZDIY resumed weekly in-person meetups on Saturday afternoons.</span>
 * <span lang="en">2023-12-07 SZDIY reopened its hackerspace in Room 314-P of the HKUST Industry, Education and Research Building and resumed Thursday evening meetups.</span>
 * <span lang="en">2025-01-11 SZDIY moved from Room 314-P to Room 314-E in the same building.</span>
+* <span lang="en">2026-12-26 SZDIY held its first General Meeting of Certified Members.</span>
